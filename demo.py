@@ -1,2 +1,2 @@
-text = "Python is easy"
+text = "Python is easylanguae"
 print(text.split())
