@@ -1,0 +1,9 @@
+person={
+    "name":"licee",
+    "age":23,
+    "city":"delhi"
+}
+print(person)
+print(person["age"])
+del(person["city"])
+print(person)
